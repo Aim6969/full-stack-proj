@@ -1,0 +1,19 @@
+/* Admin Pages */
+.admin-page { background: #f2f6fc; }
+.admin-sidebar { background: #eaf1fa; min-height: 100vh; }
+.admin-sidebar h6 { color: #53667d; font-size: 13px; }
+.admin-link { display: block; padding: 12px; border-radius: 6px; margin-bottom: 6px; text-decoration: none; color: #59687a; font-size: 14px; }
+.admin-link:hover, .admin-link.active { background: #dfeaff; color: #0d6efd; }
+.admin-card { border: 0; border-radius: 8px; box-shadow: 0 2px 12px rgba(35,65,95,.04); }
+.admin-card th { font-size: 12px; font-weight: 500; color: #7d8999; }
+.admin-card td { font-size: 12px; }
+.admin-card h3 { font-weight: 700; }
+.registration-chart { height: 270px; display: flex; gap: 20px; align-items: flex-end; justify-content: space-around; padding-top: 20px; border-bottom: 1px solid #e1e8f2; }
+.chart-column { height: 100%; width: 13%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+.chart-bar { width: 100%; background: linear-gradient(#4d9aff, #1269ef); min-height: 4px; border-radius: 3px 3px 0 0; }
+.status-published { background: #def8e9; color: #258455; border-radius: 4px; padding: 4px 8px; font-size: 11px; }
+.status-pending { background: #fff2d5; color: #ab7300; border-radius: 4px; padding: 4px 8px; font-size: 11px; }
+.status-rejected { background: #ffe1e1; color: #bd3535; border-radius: 4px; padding: 4px 8px; font-size: 11px; }
+.moderation-image { height: 135px; object-fit: cover; }
+.event-tabs .btn { font-size: 12px; }
+@media (max-width: 767px) { .admin-sidebar { min-height: auto; } .registration-chart { height: 200px; gap: 8px; } }

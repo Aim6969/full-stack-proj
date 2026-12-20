@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: eventhub-server
+    runtime: node
+    rootDir: Server
+    buildCommand: npm ci
+    startCommand: node index.js
+    healthCheckPath: /health
+    plan: free
+    envVars:
+      - key: NODE_VERSION
+        value: 22.22.0
+      - key: MONGO_URI
+        sync: false
+      - key: EMAIL_USER
+        sync: false
+      - key: EMAIL_PASS
+        sync: false
+      - key: CLIENT_URL
+        sync: false   # your static site URL, e.g. https://eventhub-client.onrender.com
+
+  - type: web
+    name: eventhub-client
+    runtime: static
+    rootDir: Clint
+    buildCommand: npm ci --include=dev && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: NODE_VERSION
+        value: 22.22.0
+      - key: VITE_API_URL
+        sync: false   # your server URL, e.g. https://eventhub-server.onrender.com

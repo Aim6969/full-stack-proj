@@ -1,0 +1,114 @@
+
+/* NAVBAR CONTAINER */
+.event-navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8edf5;
+  min-height: 65px;
+}
+
+/* ROW */
+.event-navbar .row {
+  min-height: 65px;
+}
+
+/* LOGO */
+.navbar-logo {
+  width: 30px;
+  height: 30px;
+  background-color: #0866ff;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-title {
+  font-size: 21px;
+  font-weight: 500;
+  color: #172747;
+}
+
+/* NAVIGATION */
+.navbar-links {
+  gap: 25px;
+}
+
+.navbar-links .nav-link {
+  color: #172747;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 23px 10px 20px;
+  border-bottom: 2px solid transparent;
+  text-decoration: none;
+}
+
+.navbar-links .nav-link.active {
+  color: #0866ff;
+  border-bottom: 2px solid #0866ff;
+}
+
+.navbar-links .nav-link:hover {
+  color: #0866ff;
+}
+
+/* PROFILE */
+.notification-icon {
+  color: #71809b;
+  cursor: pointer;
+}
+
+.notification-dot {
+  width: 5px;
+  height: 5px;
+  background-color: #ff5a5a;
+  border-radius: 50%;
+}
+
+.navbar-avatar {
+  width: 30px;
+  height: 30px;
+  background-color: #eaf2ff;
+  color: #0866ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-username {
+  color: #172747;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.navbar-arrow {
+  color: #71809b;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 767px) {
+  .event-navbar {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .event-navbar .row {
+    gap: 12px;
+  }
+
+  .navbar-links {
+    justify-content: center;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+
+  .navbar-links .nav-link {
+    padding: 10px 6px;
+    font-size: 11px;
+  }
+
+  .navbar-username {
+    font-size: 11px;
+  }
+}
